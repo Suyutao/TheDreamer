@@ -1,7 +1,6 @@
 The Dreamer
 Copyright 2025 Suyutao
 
-This project was designed and developed by Suyutao.
 Project Philosophy: By Students, For Students
 Tech Stack: SwiftUI + SwiftData + Swift Charts
 
