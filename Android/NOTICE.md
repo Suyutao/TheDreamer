@@ -1,11 +1,4 @@
-The Dreamer
-Copyright 2025 Suyutao
 
-Project Philosophy: By Students, For Students
-Tech Stack: SwiftUI + SwiftData + Swift Charts
-
-Development Note: This project is primarily developed with AI assistance.
-While I have basic understanding of the codebase, I rely on AI tools
 for implementation. This approach allows me to create valuable tools for
 students despite limited deep technical expertise.
 
