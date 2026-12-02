@@ -1,0 +1,5 @@
+<resources>
+    <style name="DreamerTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
